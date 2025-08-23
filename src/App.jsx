@@ -1,6 +1,7 @@
 import './App.css';
 import CurrencyDropdown from './CurrencyDropdown';
 import CurrencyContext from "./CurrencyContext";
+import { useState } from 'react';
 
 function App() {
   const [currencyFrom, setCurrencyFrom] = useState("USD");

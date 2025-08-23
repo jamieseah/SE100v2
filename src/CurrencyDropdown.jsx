@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import "./CurrencyStyling.css";
 import CurrencyConverter from "./CurrencyConverter";
 import CurrencyContext from "./CurrencyContext";
+import { useContext } from "react";
 
 function CurrencyDropdown() {
 

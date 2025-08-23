@@ -1,4 +1,5 @@
-import {useState, useEffect} from "react";
+import {useState, useEffect, useContext} from "react";
+import CurrencyContext from "./CurrencyContext";
 
 function CurrencyConverter(props) {
     const [amount, setAmount] = useState("");
